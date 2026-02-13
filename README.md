@@ -1,16 +1,121 @@
-# React + Vite
+📸 Instagram UI Clone (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A frontend-only Instagram UI clone built while learning modern React development.
+This project focuses on replicating Instagram’s layout and core visual components using React and component-based architecture.
 
-Currently, two official plugins are available:
+⚠️ This is a UI-focused project. It does not include a backend, authentication, or database.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Overview
 
-## React Compiler
+This project was built to practice:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Component-based architecture
 
-## Expanding the ESLint configuration
+React Hooks (useState, useEffect)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Props & state management
+
+UI composition
+
+Routing (if used)
+
+Modern build tooling with Vite
+
+It replicates the look and structure of Instagram’s feed interface using static or locally managed data.
+
+🛠 Tech Stack
+
+Frontend
+
+React (Functional Components)
+
+Vite
+
+React Router DOM (if used)
+
+CSS / Custom styling
+
+No Backend
+
+No database
+
+No authentication
+
+No persistent storage
+
+📂 Project Structure
+instagram/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── data/ (if you used local JSON or mock data)
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+└── vite.config.js
+
+⚙️ Installation & Setup
+1️⃣ Clone the Repository
+git clone https://github.com/abdulbasithibnhanifa/instagram-clone.git
+cd instagram-ui-clone
+
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Start Development Server
+npm run dev
+
+
+App runs on:
+
+http://localhost:5173
+
+✨ Features Implemented
+
+Instagram-style layout
+
+Feed UI rendering
+
+Reusable Post component
+
+Navigation bar
+
+Responsive layout (if implemented)
+
+Component-based architecture
+
+Clean folder structure
+
+📖 Learning Outcomes
+
+Understanding React rendering flow
+
+Breaking UI into reusable components
+
+Managing local state effectively
+
+Passing data through props
+
+Organizing scalable frontend project structure
+
+Using Vite for fast development builds
+
+🚧 Possible Future Improvements
+
+Add backend (Node.js + Express)
+
+Integrate database (MongoDB)
+
+Implement authentication
+
+Add like/comment functionality
+
+Convert to full MERN stack
+
+Deploy to Vercel
+
+📜 License
+
+This project was built for learning purposes.
